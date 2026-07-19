@@ -109,6 +109,9 @@ Features
 - Modern UI
 - Elegant Layout
 
+🔗 Live Demo
+
+www.haircuttery.com
 ---
 
 # 📈 GitHub Stats
