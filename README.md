@@ -1,138 +1,206 @@
-<div align="center">
+<h1 align="center">Hi 👋, I'm Areeba Zia</h1>
 
-# Hi 👋, I'm Areeba Zia
+<h3 align="center">
+WordPress Developer • Website Designer • Front-End Developer
+</h3>
 
-### 💻 WordPress Developer | Website Designer | Front-End Developer
-
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=WordPress+Developer;Website+Designer;Frontend+Developer;HTML+%7C+CSS+%7C+JavaScript;Creating+Fast,+Modern+%26+Responsive+Websites" alt="Typing SVG" />
-
-</div>
-
----
-
-## 👩‍💻 About Me
-
-I'm **Areeba Zia**, a passionate **WordPress Developer** and **Website Designer** with **2–3 years of experience** building fast, responsive, and user-friendly websites.
-
-I specialize in designing modern websites using **WordPress**, **Elementor**, **HTML**, **CSS**, and **JavaScript**. My goal is to create visually appealing, high-performance websites that provide an excellent user experience across all devices.
-
-🌱 I'm always learning new technologies and improving my web development skills through real-world projects.
-
----
-
-## 🚀 What I Do
-
-- 🌐 WordPress Website Development
-- 🎨 Website Design & Redesign
-- ⚡ Responsive Web Design
-- 🛒 WooCommerce Websites
-- 📱 Landing Pages
-- 🏢 Business Websites
-- 💼 Portfolio Websites
-- 📝 Blog Websites
-- 🔧 Website Maintenance
-- 📊 Data Entry
-
----
-
-## 🛠️ Tech Stack
-
-### Frontend
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js" />
+<p align="center">
+Building fast, modern and responsive websites with clean code and great user experiences.
 </p>
 
-### CMS
+<p align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=26&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=WordPress+Developer;Website+Designer;Frontend+Developer;Elementor+Expert;HTML+%7C+CSS+%7C+JavaScript;Creating+Fast+%26+Responsive+Websites" />
+</p>
+
+<p align="center">
+
+<a href="mailto:areeba1044@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://linkedin.com/in/YOUR_LINKEDIN">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://sunaecom.netlify.app/">
+<img src="https://img.shields.io/badge/Portfolio-Live-success?style=for-the-badge"/>
+</a>
+
+</p>
+
+---
+
+# 💫 About Me
+
+I'm **Areeba Zia**, a **WordPress Developer** and **Website Designer** passionate about creating modern, responsive, and user-friendly websites.
+
+With **2–3 years of experience**, I build websites that combine attractive design with performance and usability.
+
+### Currently Working With
+
+- 🌐 WordPress Development
+- 🎨 Elementor Website Design
+- 💻 Front-End Development
+- ⚡ Responsive Web Design
+- 🚀 Website Performance Optimization
+
+---
+
+# 🛠 Tech Stack
+
+### Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=wordpress" />
+
+<img src="https://skillicons.dev/icons?i=html,css,js"/>
+
+</p>
+
+### CMS & Builders
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=wordpress"/>
+
+<img src="https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white"/>
+
 </p>
 
 ### Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode"/>
+
 </p>
 
 ---
 
-## 💡 Skills
+# 💼 Services
 
-- WordPress
-- Elementor
-- HTML5
-- CSS3
-- JavaScript
-- Responsive Web Design
-- Website Redesign
-- UI Design
-- Landing Pages
-- Business Websites
-- Portfolio Websites
-- Website Maintenance
-- Data Entry
+✔ WordPress Website Development
+
+✔ Website Design & Redesign
+
+✔ Landing Pages
+
+✔ Business Websites
+
+✔ Portfolio Websites
+
+✔ WooCommerce Stores
+
+✔ Blog Websites
+
+✔ Website Maintenance
+
+✔ Responsive Design
 
 ---
 
-# 📂 Featured Projects
+# 🚀 Featured Projects
 
-## 🌟 SUNAE Hairdresser
+### 🌟 SUNAE Hairdresser
 
-Luxury Hair Salon Website
+Luxury Hair Salon Website built using **HTML, CSS & JavaScript**
 
-**Technologies**
+🔹 Responsive Design
 
-- HTML
-- CSS
-- JavaScript
+🔹 Modern User Interface
 
-🔗 Live Demo
+🔹 Premium Layout
+
+🔹 Mobile Friendly
+
+🔗 **Live Demo**
 
 https://sunaecom.netlify.app/
 
+🔗 **Repository**
+
+https://github.com/YOUR_USERNAME/sunae-hairdresser
+
 ---
 
-## 💇 Hair Cuttery
+### 💇 Hair by Mana
 
-Premium Hair Salon Website
+Elegant Hair Salon Website
 
-**Technologies**
+🔹 Responsive Design
 
-- HTML
-- CSS
-- JavaScript
+🔹 Modern UI
 
-Features
+🔹 Clean Layout
 
-- Responsive Design
-- Modern UI
-- Elegant Layout
+🔹 Optimized Performance
 
-🔗 Live Demo
+🔗 Repository
 
-www.haircuttery.com
+https://github.com/YOUR_USERNAME/hair-by-mana
 
+---
 
-# 📈 GitHub Stats
+### 💼 Personal Portfolio
+
+Modern Glassmorphism Developer Portfolio
+
+🔹 Dark / Light Mode
+
+🔹 Typing Animation
+
+🔹 Responsive Design
+
+🔹 Project Gallery
+
+🔗 Repository
+
+https://github.com/YOUR_USERNAME/portfolio
+
+---
+
+# 📊 GitHub Analytics
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight"/>
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
 
 </p>
 
 <p align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </p>
 
 ---
 
-## 📫 Connect With Me
+# 🏆 GitHub Trophies
+
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&margin-w=15&margin-h=15&no-frame=true"/>
+
+</p>
+
+---
+
+# 📈 Contribution Graph
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true"/>
+
+</p>
+
+---
+
+# 📫 Let's Connect
 
 📧 **Email**
 
@@ -142,26 +210,16 @@ areeba1044@gmail.com
 
 Lahore, Pakistan
 
----
-
-## 🌟 Goals
-
-✔ Build professional websites
-
-✔ Create responsive user interfaces
-
-✔ Learn modern web technologies
-
-✔ Contribute to open-source projects
-
-✔ Continuously improve my development skills
+💼 Open to freelance opportunities and collaborations.
 
 ---
 
 <div align="center">
 
-### ⭐ "Creating Fast, Modern & Responsive Websites."
+### ⭐ Creating Fast, Modern & Responsive Websites
 
-Thanks for visiting my profile! 😊
+*"Good design is obvious. Great design is transparent."*
+
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=6C63FF&style=for-the-badge"/>
 
 </div>
